@@ -147,7 +147,7 @@ class Scenes:
             name=SCENE_BEDROOM,
             background_color=(70, 50, 60),
             exits=[
-                (pygame.Rect(500, 700, 200, 80), SCENE_LIVING_ROOM)
+                (pygame.Rect(500, 600, 200, 80), SCENE_LIVING_ROOM)
             ],
             npc_positions={},
             evidence_positions={

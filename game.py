@@ -78,6 +78,11 @@ class Game:
     
     def handle_event(self, event):
         """处理事件"""
+        # 追踪鼠标位置
+        if event.type == pygame.MOUSEMOTION:
+            self.ui_manager.update_mouse_pos(event.pos)
+            self.inventory.update_mouse_pos(event.pos)
+        
         # 通用事件处理
         if event.type == pygame.KEYDOWN:
             self.handle_key_event(event)
